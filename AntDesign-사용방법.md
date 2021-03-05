@@ -1,6 +1,6 @@
-# **Ant Design을 사용방법**
+# **Ant Design**
 
-### **1. antd 패기지 설치**
+### **1. antd 패키지 설치**
 ![캡처](https://user-images.githubusercontent.com/49298852/110074125-0708a080-7dc4-11eb-8f00-a9dee1432ee3.JPG)
  프로젝트 터미널에서 `npm i antd`를 사용해서 antd를 설치해준다.
 ### **2. 홈페이지 접속**
