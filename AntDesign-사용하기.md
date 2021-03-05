@@ -13,7 +13,7 @@
  `import {Form,Input,Checkbox,Button} from 'antd';`
  위와 같이 필요한 기능을 가져왔으면 이제 해당되는 태그를 사용할 수 있다.
 ![캡처](https://user-images.githubusercontent.com/49298852/110075398-1a1c7000-7dc6-11eb-9533-b138841ef0a3.JPG)
-### **4. css 적용하기
+### **4. css 적용하기**
  위의 과정을 통해 기능을 구현하더라도 css는 적용되지 않은 채로 나오게 된다.
  홈페이지에서 Getting started로 들어가서 추가로 css 링크를 가져온다.
 ![캡처](https://user-images.githubusercontent.com/49298852/110076091-3f5dae00-7dc7-11eb-9322-5f6ac9a0b8db.JPG)
