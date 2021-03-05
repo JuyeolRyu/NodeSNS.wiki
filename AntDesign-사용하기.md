@@ -1,4 +1,4 @@
-**# NodeSNS 페이지의 디자인을 위해서 Ant Design을 사용한다.**
+# **NodeSNS 페이지의 디자인을 위해서 Ant Design을 사용한다.**
 
 ### **1. antd 패기지 설치**
 ![캡처](https://user-images.githubusercontent.com/49298852/110074125-0708a080-7dc4-11eb-8f00-a9dee1432ee3.JPG)
